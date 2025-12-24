@@ -1,0 +1,1 @@
+enum RegistrationType { email, phone }
